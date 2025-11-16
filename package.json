@@ -1,0 +1,22 @@
+{
+  "name": "bookhouse-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "kartik pande",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "firebase": "^11.9.0",
+    "firebase-admin": "^13.4.0",
+    "multer": "^2.0.1",
+    "nodemon": "^3.1.10",
+    "uuidv4": "^6.2.13"
+  }
+}
